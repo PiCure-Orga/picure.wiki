@@ -1,0 +1,1 @@
+![](https://mhupfauer.github.io/picure/images/project_structure_high_level_overview.png)
