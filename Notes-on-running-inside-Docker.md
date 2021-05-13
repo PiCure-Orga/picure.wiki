@@ -1,5 +1,5 @@
 Docker containers can not access the GPIO interfaces nor the I2C bus of their host system.
-Therefor the docker container has to be run with two special commands.
+Therefore the docker container has to be run with two special commands.
 
 ### I2C
 ```bash
