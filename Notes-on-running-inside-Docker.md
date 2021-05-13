@@ -16,4 +16,4 @@ Therefor the docker container has to be run with two special commands.
 docker run -p 80:5000 --device /dev/i2c-1 --device /dev/gpiomem -v picure:latest
 ```
 
-This will also expose the web service running at port 5000 inside the container on the host systems port 80 (default http port).
+This will also expose the web service running at port 5000 inside the container on the host system's port 80 (default http port).
