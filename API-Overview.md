@@ -1,0 +1,44 @@
+The API is designed to be as RESTful as possible. The interfaces accept GET as well as POST requests to the endpoints.
+
+## Hardware / Sensor states
+### Get live data
+```bash
+curl http://host:5000/state/<name>
+```
+
+_name_ has to be replaced with a name configured in config.yaml. Sensors return their current values converted to reasonable metric values. This means temperature is displayed in °C and humidity is displayed in %-rH.
+
+### Switch hardware state
+```bash
+curl \
+  -F "switch=<anyvalue>" \
+  http://host:5000/state/<name>
+```
+
+_name_ has to be replaced with a name configured in config.yaml. _anyvalue_ can be set to whatever you like.
+
+### Set hardware state
+```bash
+curl \
+  -F "state=<newstate>" \
+  http://host:5000/state/<name>
+```
+
+_name_ has to be replaced with a name configured in config.yaml. _newstate_ can be set to change the sensor to the specified state. 
+
+For `On` it accepts `true`, `yes`, `on`, `1` (case insensitive) anything else is considered `Off`.
+
+## Request multiple states / or change them in one request
+_name_ can not only be filled with one name from config.yaml. It is also possible to provide multiple names separated by comma.
+
+i.e. requesting multiple sensor outputs:
+```bash
+curl http://host:5000/state/SENSOR_TEMP,SENSOR_HUMID
+```
+
+i.e. switching multiple hardware actors to `On` state
+```bash
+curl \
+  -F "switch=1" \
+  http://host:5000/state/HEATING,UV
+```
