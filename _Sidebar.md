@@ -4,3 +4,5 @@
     * [High-Level Concept](https://github.com/mhupfauer/picure/wiki/High-level-concept-of-implementation)
   * Deployment
     * [Docker](https://github.com/mhupfauer/picure/wiki/Notes-on-running-inside-Docker)
+  * API
+    * [API Overview](https://github.com/mhupfauer/picure/wiki/API-Overview)
