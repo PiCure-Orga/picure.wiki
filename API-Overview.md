@@ -59,4 +59,5 @@ curl \
   -F "timestamp=<epoch timestamp> \
   http://host:5000/data/<sensor>
 ```
-As this would make no sense at all to submit the same datapoint to multiple sensors at once - this is not implemented.
+This could be useful if you have external sensors maybe built on esp8266 you could aggregate data on this endpoint.
+As it would make no sense at all to submit the same datapoint to multiple sensors at once - this _sensor_ does not support a comma separated list of sensors.
