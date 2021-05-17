@@ -42,3 +42,21 @@ curl \
   -F "switch=1" \
   http://host:5000/state/HEATING,UV
 ```
+
+## Data endpoint
+
+### Requesting sensor data for the last n-minutes
+```bash
+curl http://host:5000/data/<sensor>/<minutes>
+```
+As always _sensor_ can be a comma separated list of sensors defined in `config.yaml`
+
+### Adding sensor data to database
+I don't know (yet?) why this would be a good idea - but I wanted this endpoint to support post too.
+```bash
+curl \
+  -F "value=<value>" \
+  -F "timestamp=<epoch timestamp> \
+  http://host:5000/data/<sensor>
+```
+As this would make no sense at all to submit the same datapoint to multiple sensors at once - this is not implemented.
