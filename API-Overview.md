@@ -64,4 +64,4 @@ As it would make no sense at all to submit the same datapoint to multiple sensor
 
 ### Graphs
 The endpoint `/graphs/<sensor>/<minutes>` returns HTML page with charts powered by [chart.js](https://www.chartjs.org/).
-The _sensor_ parameter take a comma separated list of sensors to be rendered within the chart.
+The _sensor_ parameter takes a comma separated list of sensors to be rendered within the chart.
