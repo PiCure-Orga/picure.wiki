@@ -65,3 +65,11 @@ As it would make no sense at all to submit the same datapoint to multiple sensor
 ### Graphs
 The endpoint `/graphs/<sensor>/<minutes>` returns HTML page with charts powered by [chart.js](https://www.chartjs.org/).
 The _sensor_ parameter takes a comma separated list of sensors to be rendered within the chart.
+
+This endpoint accepts HTTP GET parameters to set the color of the lines (defaults to random colors).
+
+```bash
+curl http://host:5000/graphs/<sensor>/<minutes>?<sensor_name>=<color>&<sensor_name_n>=<color>
+```
+
+_sensor_name_ has to match one of the sensor requested in _sensor_. _color_ can be either (HTML color names)[https://www.w3schools.com/colors/colors_names.asp] or `rgb(0-255,0-255,0-255)` or `rgba(0-255,0-255,0-255,0-1)` or `hsl(0-100%,0-100%,0-100%)` or `hex(#34ebae)`
