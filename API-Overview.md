@@ -63,9 +63,15 @@ This could be useful if you have external sensors maybe built on esp8266 you cou
 As it would make no sense at all to submit the same datapoint to multiple sensors at once - this _sensor_ does not support a comma separated list of sensors.
 
 ## Graphs
+This should yield a very responsive graph that can be embedded on almost any device at almost any resolution. 
+The chart refreshes every 10 seconds.
+
+### Get graph
 The endpoint `/graphs/<sensor>/<minutes>` returns HTML page with charts powered by [chart.js](https://www.chartjs.org/).
 The _sensor_ parameter takes a comma separated list of sensors to be rendered within the chart.
 
+
+### Set color of graphs
 This endpoint accepts HTTP GET parameters to set the color of the lines (defaults to random colors).
 
 ```bash
