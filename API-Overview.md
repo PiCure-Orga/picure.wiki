@@ -75,7 +75,7 @@ The _sensor_ parameter takes a comma separated list of sensors to be rendered wi
 This endpoint accepts HTTP GET parameters to set the color of the lines (defaults to random colors).
 
 ```bash
-curl http://host:5000/graphs/<sensor>/<minutes>?<sensor_name>=<color>&<sensor_name_n>=<color>
+curl http://host:5000/graphs/<sensor>/<minutes>?<sensor_name>=<color>&<sensor_name_n>=<color>&refresh=<refresh_miliseconds>
 ```
 
 _sensor_name_ has to match one of the sensor requested in _sensor_. _color_ can be either (HTML color names)[https://www.w3schools.com/colors/colors_names.asp] or `rgb(0-255,0-255,0-255)` or `rgba(0-255,0-255,0-255,0-1)` or `hsl(0-100%,0-100%,0-100%)` or `hex(#34ebae)`
