@@ -8,6 +8,12 @@ curl http://host:5000/state/<name>
 
 _name_ has to be replaced with a name configured in config.yaml. Sensors return their current values converted to reasonable metric values. This means temperature is displayed in °C and humidity is displayed in %-rH.
 
+```bash
+curl http://host:5000/state[?FILTER=<regexp>&NAME_ONLY=<True/False>]
+```
+This returns all states. Param `FILTER` accepts any valid regex expression and param `NAME_ONLY` will flatten the array to just the names of the sensors.
+This is quite useful for the UI to client side request available sensors.
+
 ### Switch hardware state
 ```bash
 curl \
