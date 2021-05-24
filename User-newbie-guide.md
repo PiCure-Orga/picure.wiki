@@ -50,4 +50,4 @@ network={
 1. Enter ssh pi@raspberrypi.local 
 1. Password is raspberry
 1. Enter passwd and follow the instructions to change your password
-1. From here follow the instructions from here: 
+1. From here follow the instructions from here: https://github.com/mhupfauer/picure/wiki/raspbian-lite
