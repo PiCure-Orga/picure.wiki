@@ -1,5 +1,11 @@
 # Welcome to PiCure!
 
+**DISCLAIMER**
+
+NEVER EVER OPERATE 230V / 120V main circuits without proper training and certification! 
+
+This project can be a fire hazard and can cause bodily harm and or death to people if not installed correctly. PROCEDE WITH THE UTMOST CAUTION!
+
 ## Hardware requirements
 * Raspberry PI (Zero/3/4)
 * Adafruit SHTC3
