@@ -3,7 +3,7 @@ We do accept incoming pull requests, however we do require you to sign a so call
 This ensures that we hold the proper rights to your work in order to manage the project effectively. 
 
 ## Preview contracts
-You can preview the CLA contracts for [individuals](https://github.com/mhupfauer/picure/blob/master/docs/CLA/picure%20Individual%20Contributor%20License%20Agreement.docx) and [legal entities](https://github.com/mhupfauer/picure/blob/master/docs/CLA/picure%20Entity%20Contributor%20License%20Agreement.docx).
+You can preview the CLA contracts for [individuals](https://github.com/PiCure-Orga/picure/blob/master/docs/CLA/picure%20Individual%20Contributor%20License%20Agreement.docx) and [legal entities](https://github.com/PiCure-Orga/picure/blob/master/docs/CLA/picure%20Entity%20Contributor%20License%20Agreement.docx).
 
 ## Why is this needed?
 A license change or a sublicense to a corporation would require us to track down each and every contributor - ever - in order to request their approval as they would be still the sole copyright owner. A signed CLA does NOT limit you in any way shape or form in how you can use your contribution. However, you grant us a non revocable perpetual license to practically do (almost) anything with your contribution.
